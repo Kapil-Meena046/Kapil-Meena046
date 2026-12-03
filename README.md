@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,60:123b35,100:16a34a&height=210&section=header&text=Kapil%20Meena&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=ECE%20Graduate%20%7C%20Robotics%20%26%20Embedded%20Systems&descSize=18" width="100%" alt="Kapil Meena profile banner" />
+<img src="./Choso.jpeg" width="100%" alt="Choso banner image" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=800&color=39D98A&center=true&vCenter=true&width=700&lines=Building+projects+that+connect+code+and+hardware;Exploring+robotics%2C+Arduino%2C+and+ESP32;Learning+through+experiments+and+building" alt="Animated introduction" />
 
@@ -58,11 +58,7 @@ I’m an Electronics and Communication Engineering graduate interested in roboti
 
 <br />
 
-<a href="https://github.com/Kapil-Meena046">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kapil-Meena046&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="GitHub contribution activity graph" />
-</a>
-
-<br />
+<p>My GitHub contribution calendar appears below this README on my profile.</p>
 
 <a href="https://github.com/pulls?q=is%3Apr+author%3AKapil-Meena046">View my pull requests →</a> · <a href="https://github.com/Kapil-Meena046?tab=repositories">Browse all repositories →</a>
 
