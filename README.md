@@ -1,115 +1,63 @@
-<div align="center">
+# Kapil Meena
 
-<img src="./Choso.jpeg" width="100%" alt="Choso banner image" />
+**Electronics engineer building robotics and embedded systems, with VLSI depth.**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=800&color=39D98A&center=true&vCenter=true&width=700&lines=Building+projects+that+connect+code+and+hardware;Exploring+robotics%2C+Arduino%2C+and+ESP32;Learning+through+experiments+and+building" alt="Animated introduction" />
+ECE dual-degree graduate (B.Tech + M.Tech) from NIT Hamirpur. I build hands-on projects with ROS 2, Gazebo, ESP32, Arduino, Python and OpenCV, and I share my robotics journey publicly.
 
-<a href="https://github.com/Kapil-Meena046?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FKapil-Meena046&query=%24.public_repos&label=Public%20Repos&color=238636&style=for-the-badge" alt="Public repositories" /></a>
-<a href="https://github.com/Kapil-Meena046"><img src="https://img.shields.io/github/followers/Kapil-Meena046?label=Followers&style=for-the-badge&color=0969da" alt="GitHub followers" /></a>
+- 🎓 NIT Hamirpur — Dual Degree in Electronics & Communication Engineering (2022–2026)
+- 🤖 Focus: Robotics, Embedded Systems, IoT, Computer Vision
+- 🔧 Hardware: ESP32, Arduino, sensors, microcontrollers
+- 💻 Software: Python, Embedded C, C++, ROS 2, Gazebo, Ubuntu/Linux, Git
+- 🎬 I document learning robotics from zero on YouTube
 
-</div>
+## Featured Projects
 
----
-
-## About Me
-
-I’m an Electronics and Communication Engineering graduate interested in robotics, embedded systems, and building useful software. I enjoy exploring ideas through hands-on projects, from robots and sensors to web apps and creative tools.
-
-- 🎓 Electronics and Communication Engineering graduate
-- 🤖 Interested in robotics, embedded systems, and automation
-- 🔧 Exploring Arduino, ESP32, sensors, and microcontrollers
-- 💻 Learning Python, Embedded C, and web development
-- 🚀 Building projects and learning by doing
-
-## Skills & Interests
-
-<div align="center">
-
-<a href="https://github.com/topics/arduino"><img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" /></a>
-<a href="https://github.com/topics/esp32"><img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" /></a>
-<a href="https://github.com/topics/robotics"><img src="https://img.shields.io/badge/Robotics-252525?style=for-the-badge&logo=probot&logoColor=white" alt="Robotics" /></a>
-<a href="https://github.com/topics/iot"><img src="https://img.shields.io/badge/IoT-4C8BF5?style=for-the-badge&logo=internetofthings&logoColor=white" alt="IoT" /></a>
-<a href="https://github.com/topics/python"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
-<a href="https://github.com/topics/c"><img src="https://img.shields.io/badge/Embedded%20C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="Embedded C" /></a>
-<a href="https://github.com/topics/html"><img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" /></a>
-<a href="https://github.com/topics/css"><img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" /></a>
-<a href="https://github.com/topics/javascript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
-
-</div>
-
----
-
-## GitHub Activity & Profile Signals
-
-<div align="center">
-
-<a href="https://github.com/Kapil-Meena046">
-  <img height="180" src="https://github-stats-extended.vercel.app/api?username=Kapil-Meena046&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats including commits, stars, pull requests, and contributions" />
-</a>
-<a href="https://github.com/Kapil-Meena046?tab=repositories">
-  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Kapil-Meena046&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used programming languages across public repositories" />
-</a>
-
-<br />
-
-<a href="https://github.com/Kapil-Meena046">
-  <img src="https://streak-stats.demolab.com?user=Kapil-Meena046&theme=tokyonight&hide_border=true" alt="Total contributions, current streak, and longest streak" />
-</a>
-
-<br />
-
-<p>My GitHub contribution calendar appears below this README on my profile.</p>
-
-<a href="https://github.com/pulls?q=is%3Apr+author%3AKapil-Meena046">View my pull requests →</a> · <a href="https://github.com/Kapil-Meena046?tab=repositories">Browse all repositories →</a>
-
-</div>
-
-> Language percentages are estimated from code in public repositories. The hardware and robotics badges show tools and interests, not usage percentages.
-
----
-
-## Projects
-
-Here are my public project repositories, grouped by area. Select a project to open its repository.
-
-### Robotics, Embedded Systems & ECE
-
-| Project | About |
+### Robotics & Simulation
+| Project | What it shows |
 |---|---|
-| [Pick Up Robot](https://github.com/Kapil-Meena046/pick-up-robot) | Robotics project |
-| [Object Avoider](https://github.com/Kapil-Meena046/object-avoider) | Quarky robot project using an ultrasonic sensor to avoid objects |
-| [Car Parking](https://github.com/Kapil-Meena046/Car_Parking) | Car parking project |
-| [Parking CAR](https://github.com/Kapil-Meena046/Parking-CAR) | Car parking project |
-| [Finger Detect](https://github.com/Kapil-Meena046/Finger-Detect) | Finger detection project |
-| [Sign Language](https://github.com/Kapil-Meena046/sign-Language) | Sign language project |
-| [ECE Interview](https://github.com/Kapil-Meena046/ECE-Interview) | ECE interview repository |
+| [gazebo-robot-models](https://github.com/Kapil-Meena046/gazebo-robot-models) | Robot models in Gazebo using SDF — basic model + moving robot model |
+| [ROS2_Interoperability_RRBot](https://github.com/Kapil-Meena046/ROS2_Interoperability_RRBot) | ROS 2 robot simulation work |
+| [Desk-Buddy](https://github.com/Kapil-Meena046/Desk-Buddy) | AI desk buddy robot (C++) |
+| [object-avoider](https://github.com/Kapil-Meena046/object-avoider) | Obstacle-avoiding robot using Quarky + ultrasonic sensor |
+| [pick-up-robot](https://github.com/Kapil-Meena046/pick-up-robot) | Pick-and-place style robotics project |
+| [Robotic-Journey](https://github.com/Kapil-Meena046/Robotic-Journey) | My robotics learning journey |
 
-### Web Apps & Creative Projects
-
-| Project | About |
+### Embedded, IoT & Computer Vision
+| Project | What it shows |
 |---|---|
-| [Portfolio](https://github.com/Kapil-Meena046/kapil-meena-portfolio) | Personal portfolio project |
-| [Flow](https://github.com/Kapil-Meena046/Verba-alternative-of-grammarly) | Voice-to-text and text-to-speech workspace |
-| [Rajwada Invites](https://github.com/Kapil-Meena046/Rajwada-Invites) | Wedding invitation showcase inspired by Rajasthan |
-| [Baby Shower Invitation](https://github.com/Kapil-Meena046/baby-shower-invitation-draft) | Mobile-first invitation page |
-| [Grand Line Atlas](https://github.com/Kapil-Meena046/onepieceatlas) | One Piece fan encyclopedia |
-| [SHISHU](https://github.com/Kapil-Meena046/SHISHU) | Anime archive |
-| [itachi-crow](https://github.com/Kapil-Meena046/itachi-crow) | Project repository |
+| [Finger-Detect](https://github.com/Kapil-Meena046/Finger-Detect) | Python/OpenCV finger detection |
+| [sign-Language](https://github.com/Kapil-Meena046/sign-Language) | Sign language recognition experiment |
+| [Car_Parking](https://github.com/Kapil-Meena046/Car_Parking) | Smart car parking system |
+| [Maze_Game](https://github.com/Kapil-Meena046/Maze_Game) | PictoBlox game — movement, events, collision detection |
 
-### Games & Experiments
-
-| Project | About |
+### VLSI & Digital Design (SystemVerilog)
+| Project | What it shows |
 |---|---|
-| [Maze Game](https://github.com/Kapil-Meena046/Maze_Game) | PictoBlox game exploring movement, events, and collision detection |
-| [Rock Paper Scissors](https://github.com/Kapil-Meena046/rock-paper-scissors) | Game project |
-| [ballon](https://github.com/Kapil-Meena046/ballon) | Project repository |
+| [Synchronous-FIFO](https://github.com/Kapil-Meena046/Synchronous-FIFO) | Synchronous FIFO design |
+| [UART-Communication](https://github.com/Kapil-Meena046/UART-Communication) | UART communication module |
+| [Digital-Door-Lock-Password-FSM-](https://github.com/Kapil-Meena046/Digital-Door-Lock-Password-FSM-) | FSM-based password door lock |
+| [Binary-to-Grey-Code](https://github.com/Kapil-Meena046/Binary-to-Grey-Code) | Binary to Gray code converter |
+
+## Skills
+
+**Robotics:** ROS 2 · Gazebo · SDF/URDF · Ubuntu/Linux
+**Embedded & IoT:** ESP32 · Arduino · Embedded C · Sensor Interfacing · IoT
+**Programming:** Python · C++ · Embedded C · SystemVerilog
+**Computer Vision:** OpenCV · MediaPipe
+**Tools:** Git · GitHub · VS Code · Arduino IDE · ModelSim
+
+## Experience Highlights
+
+- VLSI System-on-Chip (SoC) Design Intern — Maven Silicon (2024)
+- Research Intern — The LNMIIT, Jaipur (2024)
+- Robotics Teacher (Part-Time) — BrightCHAMPS
+
+## Connect
+
+- LinkedIn: [linkedin.com/in/kapilmeena2203](https://www.linkedin.com/in/kapilmeena2203)
+- YouTube: [@KapilMeena-k8t3u](https://www.youtube.com/@KapilMeena-k8t3u) — learning robotics from zero
+- Instagram: [@kapill009](https://www.instagram.com/kapill009)
 
 ---
 
-<div align="center">
-
-### Thanks for visiting!
-
-Follow my projects and experiments on [GitHub](https://github.com/Kapil-Meena046).
-
-</div>
+*Open to robotics / embedded systems fresher and intern opportunities in India.*
